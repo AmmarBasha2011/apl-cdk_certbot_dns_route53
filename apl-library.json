@@ -1,0 +1,20 @@
+{
+  "name": "cdk_certbot_dns_route53",
+  "package": "cdk-certbot-dns-route53",
+  "version": "1.0.0",
+  "title": "مكتبة cdk_certbot_dns_route53 للغة APL",
+  "description": "مكتبة cdk_certbot_dns_route53 للغة APL. كلمات عربية للغة APL تلف حزمة cdk_certbot_dns_route53.",
+  "entry": "cdk_certbot_dns_route53_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdk-certbot-dns-route53"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdk_certbot_dns_route53"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdk_certbot_dns_route53"
+}
