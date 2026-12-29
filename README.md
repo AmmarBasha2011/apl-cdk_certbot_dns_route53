@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة cdk_certbot_dns_route53 للغة APL
 
 مكتبة cdk_certbot_dns_route53 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cdk_certbot_dns_route53`.
